@@ -1,6 +1,6 @@
-const express = require('express');
-const app = express();
-const http = require('http').createServer(app);
+const express = require('express'); // loading the Express library 
+const app = express(); // creating a variable for the express App
+const http = require('http').createServer(app); // creating a HTTP Server
 
 const PORT = process.env.PORT || 7000;
 
